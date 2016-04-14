@@ -8,3 +8,7 @@
 ## Acuerdos adoptados
 
 Ponernos con la interfaz y arreglar lo ya hecho
+
+## Páginas de interes
+
+* http://www.thymeleaf.org/ 
